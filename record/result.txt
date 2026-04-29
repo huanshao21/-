@@ -1,0 +1,10 @@
+epoch: 790 loss: 0.5985 acc: 0.7464 time: 0.0104s
+epoch: 791 loss: 0.5967 acc: 0.7174 time: 0.0039s
+epoch: 792 loss: 0.5838 acc: 0.7609 time: 0.0046s
+epoch: 793 loss: 0.5784 acc: 0.7464 time: 0.0046s
+epoch: 794 loss: 0.6037 acc: 0.7464 time: 0.0046s
+epoch: 795 loss: 0.5700 acc: 0.7754 time: 0.0048s
+epoch: 796 loss: 0.5651 acc: 0.7681 time: 0.0047s
+epoch: 797 loss: 0.5806 acc: 0.7536 time: 0.0040s
+epoch: 798 loss: 0.5756 acc: 0.7681 time: 0.0041s
+epoch: 799 loss: 0.6146 acc: 0.7681 time: 0.0047s
